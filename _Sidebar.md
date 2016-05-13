@@ -1,6 +1,6 @@
 **API Docs**
 
 * [[客户端签名]]
-* [[Oauth]]
+* [[Oauth2]]
 * [[User]]
 * [[Frequently Asked Questions|FAQ]]
